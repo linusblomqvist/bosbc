@@ -5,6 +5,6 @@ account: linusblomqvist
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 13515830
-bundleId: 12920196
+bundleId: 12945971
 url: https://linusblomqvist.shinyapps.io/bosbc/
 version: 1
